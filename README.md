@@ -29,4 +29,4 @@ In Steam, right-click **Counter-Strike 2** and go to **Properties â†’ General â†
 
 - `autoexecs2.cfg` - Main config file with all settings and binds. This file is executed automatically on game launch.
 - `practice.cfg` - Config for practice and demo review. This file is executed when you run `exec practice.cfg` in the console.
-- `listenserver.cfg` - Config for listen server. This file is executed when you host a server for yourself or friends, such as with `map de_dust2` or `map workshop/1234567890`.
+- `listenserver.cfg` - Config for listen server. This file is executed when you host a server for yourself or friends, such as with `map de_dust2` or `map workshop/1234567890`.    
